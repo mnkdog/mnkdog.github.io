@@ -12,3 +12,8 @@ plugins:
 feed:
   path: feed.xml
 exclude: [README.md, new-post.sh, Gemfile, Gemfile.lock]
+defaults:
+  - scope: { path: "", type: posts }
+    values: { layout: post }
+  - scope: { path: "" }
+    values: { layout: default }
