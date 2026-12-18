@@ -1,6 +1,6 @@
 ---
 title: "Pareto's law and when to stop testing"
-date: 2024-09-25 16:00:00 +0100
+date: 2024-05-21 09:00:00 +0000
 tags: [testing]
 ---
 

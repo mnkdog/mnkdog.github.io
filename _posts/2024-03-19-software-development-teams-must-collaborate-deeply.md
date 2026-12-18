@@ -1,6 +1,6 @@
 ---
 title: "Software development teams must collaborate, deeply"
-date: 2024-09-25 14:00:00 +0100
+date: 2024-03-19 09:00:00 +0000
 tags: [testing]
 ---
 

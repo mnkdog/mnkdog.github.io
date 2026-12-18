@@ -1,6 +1,6 @@
 ---
 title: "Using bash to create a very simple blog site"
-date: 2024-09-25 19:00:00 +0100
+date: 2024-08-19 09:00:00 +0000
 tags: [tech]
 ---
 

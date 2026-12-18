@@ -1,6 +1,6 @@
 ---
 title: "Counterfactual thinking: good and bad for us"
-date: 2024-09-25 17:00:00 +0100
+date: 2024-06-18 09:00:00 +0000
 tags: [thinking]
 ---
 

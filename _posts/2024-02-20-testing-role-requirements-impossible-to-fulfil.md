@@ -1,6 +1,6 @@
 ---
 title: "Testing role requirements impossible to fulfil"
-date: 2024-09-25 13:00:00 +0100
+date: 2024-02-20 09:00:00 +0000
 tags: [testing]
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "A 'Sliding Doors' moment, or is it?"
-date: 2024-09-25 18:00:00 +0100
+date: 2024-07-24 09:00:00 +0000
 tags: [thinking]
 ---
 

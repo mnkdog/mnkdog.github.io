@@ -1,6 +1,6 @@
 ---
 title: "QA Testers to gain upper hand over software developers?"
-date: 2024-09-25 15:00:00 +0100
+date: 2024-04-23 09:00:00 +0000
 tags: [testing]
 ---
 
