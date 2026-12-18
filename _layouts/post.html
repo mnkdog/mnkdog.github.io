@@ -1,0 +1,11 @@
+---
+layout: default
+---
+<article>
+  <p class="meta">{{ page.date | date: "%-d %B %Y" }}{% for tag in page.tags %} · <a class="tag" href="/tags/#{{ tag | slugify }}">{{ tag }}</a>{% endfor %}</p>
+  <h1>{{ page.title }}</h1>
+{{ content }}
+</article>
+<h2>Recent posts</h2>
+{% assign recent = site.posts | where_exp: "p", "p.url != page.url" | slice: 0, 5 %}
+{% include post-list.html posts=recent %}

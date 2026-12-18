@@ -1,0 +1,14 @@
+title: monkeydog
+description: Reflections on testing, technology, psychology and whatever else I'm learning along the way.
+url: https://monkeydog.uk
+lang: en-GB
+timezone: Europe/London
+permalink: /blog/posts/:title.html
+markdown: kramdown
+kramdown:
+  input: GFM
+plugins:
+  - jekyll-feed
+feed:
+  path: feed.xml
+exclude: [README.md, new-post.sh, Gemfile, Gemfile.lock]
